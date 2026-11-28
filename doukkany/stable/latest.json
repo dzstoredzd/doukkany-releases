@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.7.0-10",
-  "version": "1.7.0",
-  "build": 10,
-  "commitSha": "412822fbdeb05e2081ea8240ef2d8e61a79dd5d7",
+  "releaseId": "1.8.0-11",
+  "version": "1.8.0",
+  "build": 11,
+  "commitSha": "b37d834685ba742c7af6855373ca5d186ad38252",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "حاسوب المحل الجديد يفتح مباشرة على البيع حتى يضع أحدٌ رمزًا سريًّا.\nاختيار اللغة ونشاط المحل بأزرار في الشاشات الأولى.\nيُجهّز حاسوب المحل نفسه ليخدم الهواتف والحواسيب الأخرى.\nإذا تغيّر حاسوب المحل، اربط الهاتف بحاسوب المحل الجديد.\nالهاتف المربوط يفتح على «من يعمل الآن؟» ولا يتوقف.\nالقوائم على الهواتف تبقى تُحمَّل بين الشاشات.\nإزالة أبسط على Windows. رمز جديد: حاسوب المحل مع هاتف.",
-    "en": "A new shop PC opens straight on selling until someone sets a PIN.\nLanguage and shop activity are buttons on the first screens.\nThe shop PC sets itself up to serve phones and other computers.\nIf the shop PC changed, link the phone to the new shop PC.\nA linked phone reopens on \"Who is working?\" and no longer gets stuck.\nLists on phones keep loading between screens.\nSimpler uninstall on Windows. New code: shop PC + one phone.",
-    "fr": "Un nouveau PC de boutique ouvre directement la vente tant que personne n'a de code PIN.\nLangue et activité de la boutique en boutons sur les premiers écrans.\nLe PC de la boutique se prépare seul pour servir téléphones et ordinateurs.\nSi le PC a changé, liez le téléphone au nouveau PC.\nUn téléphone lié se rouvre sur « Qui travaille ? » sans bloquer.\nLes listes sur téléphone se chargent entre les écrans.\nDésinstallation plus simple sur Windows. Nouveau code : PC + un téléphone."
+    "ar": "دروس بالفيديو داخل التطبيق: 25 فيديو قصيرًا لتتعلّم البرنامج.\r\nعلى Windows: اختر «هذا هو الحاسوب الرئيسي» أو «حاسوب آخر» من الشاشة الأولى.\r\nسؤال للتأكيد قبل أن يصبح الحاسوب هو الحاسوب الرئيسي للمحل.\r\nأسماء اللغات مكتوبة بلغتها في الشاشة الأولى.\r\nزر جديد لاسترجاع بيانات المحل من Store Soft.",
+    "en": "Video lessons in the app: 25 short videos to learn Doukkany.\r\nOn Windows: choose \"This is the main PC\" or \"Another PC\" on the first screen.\r\nA question to confirm before a PC becomes the shop's main PC.\r\nLanguage names are written in their own language on the first screen.\r\nNew button to bring your shop's data from Store Soft.",
+    "fr": "Leçons vidéo dans l'application : 25 courtes vidéos pour apprendre Doukkany.\r\nSur Windows : choisissez « C'est le PC principal » ou « Un autre PC » au premier écran.\r\nUne question pour confirmer avant qu'un PC devienne le PC principal de la boutique.\r\nLes langues sont écrites dans leur propre langue au premier écran.\r\nNouveau bouton pour reprendre les données de la boutique depuis Store Soft."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.7.0-10/Doukkany-1.7.0-10.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.7.0-10",
-  "sha256": "bc7411b3e95dd3aba583291e8e5be3aeb6d3058378709f3212e085b1dc745412",
-  "size": 32022253,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.8.0-11/Doukkany-1.8.0-11.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.8.0-11",
+  "sha256": "0a26d367bdd96851420510bd2c3932a000d22eef557c545ae5e4f9e9323715ab",
+  "size": 32036710,
   "signed": false
 }
