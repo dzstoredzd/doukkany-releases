@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.8.0-11",
-  "version": "1.8.0",
-  "build": 11,
-  "commitSha": "b37d834685ba742c7af6855373ca5d186ad38252",
+  "releaseId": "1.9.0-12",
+  "version": "1.9.0",
+  "build": 12,
+  "commitSha": "a4db213b7b47f41996dafc489e58a9c3d43af34e",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "دروس بالفيديو داخل التطبيق: 25 فيديو قصيرًا لتتعلّم البرنامج.\r\nعلى Windows: اختر «هذا هو الحاسوب الرئيسي» أو «حاسوب آخر» من الشاشة الأولى.\r\nسؤال للتأكيد قبل أن يصبح الحاسوب هو الحاسوب الرئيسي للمحل.\r\nأسماء اللغات مكتوبة بلغتها في الشاشة الأولى.\r\nزر جديد لاسترجاع بيانات المحل من Store Soft.",
-    "en": "Video lessons in the app: 25 short videos to learn Doukkany.\r\nOn Windows: choose \"This is the main PC\" or \"Another PC\" on the first screen.\r\nA question to confirm before a PC becomes the shop's main PC.\r\nLanguage names are written in their own language on the first screen.\r\nNew button to bring your shop's data from Store Soft.",
-    "fr": "Leçons vidéo dans l'application : 25 courtes vidéos pour apprendre Doukkany.\r\nSur Windows : choisissez « C'est le PC principal » ou « Un autre PC » au premier écran.\r\nUne question pour confirmer avant qu'un PC devienne le PC principal de la boutique.\r\nLes langues sont écrites dans leur propre langue au premier écran.\r\nNouveau bouton pour reprendre les données de la boutique depuis Store Soft."
+    "ar": "على Windows: زر «حفظ وإضافة منتج آخر» يُبقي النافذة مفتوحة، والمؤشر في خانة الباركود لقارئ الباركود.\nشاشة «من يعمل الآن؟» لم تعد تبقى في انتظار بلا نهاية.\nإذا تعذّر عرض الأسماء، تظهر رسالة مع زر «إعادة المحاولة».",
+    "en": "On Windows: \"Save and add another\" keeps the window open, with the cursor in the barcode box for your scanner.\nThe \"Who is working?\" screen no longer keeps loading for ever.\nIf the names cannot be shown, a message with a \"Try again\" button appears.",
+    "fr": "Sur Windows : « Enregistrer et en ajouter un autre » garde la fenêtre ouverte, le curseur dans la case code-barres pour votre lecteur.\nL'écran « Qui travaille ? » ne reste plus en chargement sans fin.\nSi les noms ne s'affichent pas, un message avec un bouton « Réessayer » apparaît."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.8.0-11/Doukkany-1.8.0-11.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.8.0-11",
-  "sha256": "0a26d367bdd96851420510bd2c3932a000d22eef557c545ae5e4f9e9323715ab",
-  "size": 32036710,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.9.0-12/Doukkany-1.9.0-12.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.9.0-12",
+  "sha256": "5682927b1757b0758a8aed643e3728e736a8cb67e3f983ec00a7d9a8e33f509e",
+  "size": 32040738,
   "signed": false
 }
