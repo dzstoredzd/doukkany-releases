@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.9.0-12",
-  "version": "1.9.0",
-  "build": 12,
-  "commitSha": "a4db213b7b47f41996dafc489e58a9c3d43af34e",
+  "releaseId": "1.10.0-14",
+  "version": "1.10.0",
+  "build": 14,
+  "commitSha": "dd0bb5bba2ce4f1f436485ec5b8fe31718481e51",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "على Windows: زر «حفظ وإضافة منتج آخر» يُبقي النافذة مفتوحة، والمؤشر في خانة الباركود لقارئ الباركود.\nشاشة «من يعمل الآن؟» لم تعد تبقى في انتظار بلا نهاية.\nإذا تعذّر عرض الأسماء، تظهر رسالة مع زر «إعادة المحاولة».",
-    "en": "On Windows: \"Save and add another\" keeps the window open, with the cursor in the barcode box for your scanner.\nThe \"Who is working?\" screen no longer keeps loading for ever.\nIf the names cannot be shown, a message with a \"Try again\" button appears.",
-    "fr": "Sur Windows : « Enregistrer et en ajouter un autre » garde la fenêtre ouverte, le curseur dans la case code-barres pour votre lecteur.\nL'écran « Qui travaille ? » ne reste plus en chargement sans fin.\nSi les noms ne s'affichent pas, un message avec un bouton « Réessayer » apparaît."
+    "ar": "شاشة البيع على الكمبيوتر: المجموع أكبر وأوضح.\nإذا بقيت صفحة في التحميل أكثر من 30 ثانية: زر «إعادة المحاولة» وزر «رفع إلى الدعم».\n«رفع إلى الدعم» متاح الآن للجميع، وفي رسائل الأخطاء أيضًا.\nتحذير أحمر قبل استعادة ملف من Store Soft.\nعلى الكمبيوتر الرئيسي للمحل: يتحدّث خادم المحل مع التطبيق (اضغط «نعم» في نافذة Windows).",
+    "en": "Sell screen on PC: the total is bigger and clearer.\nIf a page keeps loading for more than 30 seconds: a \"Try again\" button and an \"Upload to support\" button.\n\"Upload to support\" is now available to everyone, and in error messages too.\nA red warning before restoring a file from Store Soft.\nOn the main shop PC: the shop server updates with the app (press \"Yes\" in the Windows window).",
+    "fr": "Écran de vente sur PC : le total est plus grand et plus clair.\nSi une page charge plus de 30 secondes : un bouton « Réessayer » et un bouton « Envoyer au support ».\n« Envoyer au support » est maintenant disponible pour tous, et aussi dans les messages d'erreur.\nUn avertissement rouge avant de restaurer un fichier de Store Soft.\nSur le PC principal du magasin : le serveur du magasin se met à jour avec l'application (appuyez sur « Oui » dans la fenêtre Windows)."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.9.0-12/Doukkany-1.9.0-12.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.9.0-12",
-  "sha256": "5682927b1757b0758a8aed643e3728e736a8cb67e3f983ec00a7d9a8e33f509e",
-  "size": 32040738,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.10.0-14/Doukkany-1.10.0-14.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.10.0-14",
+  "sha256": "e6af1a452489a99a5898ce5e11227512156e752acf73a132c551a444991aca87",
+  "size": 32057429,
   "signed": false
 }
