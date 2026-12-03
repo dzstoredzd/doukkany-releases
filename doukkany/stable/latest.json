@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.11.0-15",
-  "version": "1.11.0",
-  "build": 15,
-  "commitSha": "3e60d90dd93dbffc4203db586d763342f0ae2e7d",
+  "releaseId": "1.12.0-16",
+  "version": "1.12.0",
+  "build": 16,
+  "commitSha": "5984b3c3d0416415b67f55576923fddcd52bace3",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "إذا بقيت صفحة في التحميل أكثر من 30 ثانية: زر «إعادة المحاولة» وزر «رفع إلى الدعم».\n«رفع إلى الدعم» متاح الآن للجميع، وفي رسائل الأخطاء أيضًا.\nعلى هاتف أو كمبيوتر مربوط بالكمبيوتر الرئيسي: يرسل المالك بيانات المحل، والكمبيوتر الرئيسي هو الذي يرفعها.\nعلى الكمبيوتر: تحذير أحمر قبل استعادة ملف من Store Soft.",
-    "en": "If a page keeps loading for more than 30 seconds: a \"Try again\" button and an \"Upload to support\" button.\n\"Upload to support\" is now available to everyone, and in error messages too.\nOn a phone or PC linked to the main PC: the owner can send the shop data; the main PC uploads it.\nOn PC: a red warning before restoring a file from Store Soft.",
-    "fr": "Si une page charge plus de 30 secondes : un bouton « Réessayer » et un bouton « Envoyer au support ».\n« Envoyer au support » est maintenant disponible pour tous, et aussi dans les messages d'erreur.\nSur un téléphone ou un PC relié au PC principal : le propriétaire peut envoyer les données du magasin ; le PC principal les envoie.\nSur PC : un avertissement rouge avant de restaurer un fichier de Store Soft."
+    "ar": "على الهاتف: فعّل التطبيق بمسح رمز QR، أو باختيار صورة رمز QR من الصور.\nيبدأ التفعيل مباشرة بعد قراءة الرمز. كتابة الرمز باليد ما زالت متاحة.",
+    "en": "On the phone: activate the app by scanning a QR code, or by picking a QR code picture from your photos.\nActivation starts right after the code is read. Typing the code by hand still works.",
+    "fr": "Sur le téléphone : activez l'application en scannant un code QR, ou en choisissant une image du code QR dans vos photos.\nL'activation démarre dès que le code est lu. Vous pouvez toujours taper le code à la main."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.11.0-15/Doukkany-1.11.0-15.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.11.0-15",
-  "sha256": "8511e2aac4f6756d205c60512cd75c89d1ff82abd2416ba706b71624462c518d",
-  "size": 32344642,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.12.0-16/Doukkany-1.12.0-16.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.12.0-16",
+  "sha256": "ddd812f0d5f795d095964e3c131c9ad7eefa7aedf226e1a32bfe601798999d30",
+  "size": 32349303,
   "signed": false
 }
