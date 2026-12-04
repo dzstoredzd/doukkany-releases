@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.12.0-16",
-  "version": "1.12.0",
-  "build": 16,
-  "commitSha": "5984b3c3d0416415b67f55576923fddcd52bace3",
+  "releaseId": "1.12.1-17",
+  "version": "1.12.1",
+  "build": 17,
+  "commitSha": "11052d486d908d3b5db430934de51718207349a5",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "على الهاتف: فعّل التطبيق بمسح رمز QR، أو باختيار صورة رمز QR من الصور.\nيبدأ التفعيل مباشرة بعد قراءة الرمز. كتابة الرمز باليد ما زالت متاحة.",
-    "en": "On the phone: activate the app by scanning a QR code, or by picking a QR code picture from your photos.\nActivation starts right after the code is read. Typing the code by hand still works.",
-    "fr": "Sur le téléphone : activez l'application en scannant un code QR, ou en choisissant une image du code QR dans vos photos.\nL'activation démarre dès que le code est lu. Vous pouvez toujours taper le code à la main."
+    "ar": "إصلاح: كان الحاسوب الرئيسي للمحل يعمل بقوة حتى دون استعمال، فتبقى مروحة الحاسوب تدور.\nأصبح التطبيق هادئًا عند عدم الاستعمال، على الحاسوب وعلى الهاتف المرتبط به.",
+    "en": "Fix: the shop's main PC kept working hard even when nobody used it, so the PC fan never stopped.\nThe app is now quiet when idle, on the PC and on a phone linked to it.",
+    "fr": "Correction : le PC principal du magasin travaillait fort même sans utilisation, et son ventilateur ne s'arrêtait pas.\nL'application est maintenant calme au repos, sur le PC et sur un téléphone relié."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.12.0-16/Doukkany-1.12.0-16.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.12.0-16",
-  "sha256": "ddd812f0d5f795d095964e3c131c9ad7eefa7aedf226e1a32bfe601798999d30",
-  "size": 32349303,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.12.1-17/Doukkany-1.12.1-17.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.12.1-17",
+  "sha256": "364e9b823b79737cac6266d67897658a9fce4d84b5a370302fe57fdeb9f67ab8",
+  "size": 32353446,
   "signed": false
 }
