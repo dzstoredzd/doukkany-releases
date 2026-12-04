@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.12.1-17",
-  "version": "1.12.1",
-  "build": 17,
-  "commitSha": "11052d486d908d3b5db430934de51718207349a5",
+  "releaseId": "1.12.2-18",
+  "version": "1.12.2",
+  "build": 18,
+  "commitSha": "f315cecbdeeee1e5d348e094b828fbc1d07c3e42",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "إصلاح: كان الحاسوب الرئيسي للمحل يعمل بقوة حتى دون استعمال، فتبقى مروحة الحاسوب تدور.\nأصبح التطبيق هادئًا عند عدم الاستعمال، على الحاسوب وعلى الهاتف المرتبط به.",
-    "en": "Fix: the shop's main PC kept working hard even when nobody used it, so the PC fan never stopped.\nThe app is now quiet when idle, on the PC and on a phone linked to it.",
-    "fr": "Correction : le PC principal du magasin travaillait fort même sans utilisation, et son ventilateur ne s'arrêtait pas.\nL'application est maintenant calme au repos, sur le PC et sur un téléphone relié."
+    "ar": "إصلاح: كان الحاسوب الرئيسي للمحل يبقى أحيانًا على شاشة «من يعمل الآن؟» ويقول إنه لا يصل إلى حاسوب المحل.\nأصبح الحاسوب الرئيسي يعيد الربط وحده، ويعرض الهاتف أو الحاسوب الآخر زر «اربط من جديد».",
+    "en": "Fix: the shop's main PC could stay on \"Who is working?\" saying it cannot reach the shop PC.\nThe main PC now links again by itself, and a phone or another PC shows a \"Link again\" button.",
+    "fr": "Correction : le PC principal du magasin pouvait rester sur « Qui travaille ? » en disant qu'il ne joint pas le PC du magasin.\nLe PC principal se relie maintenant tout seul, et un téléphone ou un autre PC affiche un bouton « Relier à nouveau »."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.12.1-17/Doukkany-1.12.1-17.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.12.1-17",
-  "sha256": "364e9b823b79737cac6266d67897658a9fce4d84b5a370302fe57fdeb9f67ab8",
-  "size": 32353446,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.12.2-18/Doukkany-1.12.2-18.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.12.2-18",
+  "sha256": "87b5b813755f370a3b3fdcc0a825c0cf5f8a8599d13ce7c8261cd6f7a8d0e994",
+  "size": 32349523,
   "signed": false
 }
