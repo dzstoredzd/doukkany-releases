@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.12.2-18",
-  "version": "1.12.2",
-  "build": 18,
-  "commitSha": "f315cecbdeeee1e5d348e094b828fbc1d07c3e42",
+  "releaseId": "1.14.0-20",
+  "version": "1.14.0",
+  "build": 20,
+  "commitSha": "958b1d95b92f79210f7c9a84196614967d8b92b4",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "إصلاح: كان الحاسوب الرئيسي للمحل يبقى أحيانًا على شاشة «من يعمل الآن؟» ويقول إنه لا يصل إلى حاسوب المحل.\nأصبح الحاسوب الرئيسي يعيد الربط وحده، ويعرض الهاتف أو الحاسوب الآخر زر «اربط من جديد».",
-    "en": "Fix: the shop's main PC could stay on \"Who is working?\" saying it cannot reach the shop PC.\nThe main PC now links again by itself, and a phone or another PC shows a \"Link again\" button.",
-    "fr": "Correction : le PC principal du magasin pouvait rester sur « Qui travaille ? » en disant qu'il ne joint pas le PC du magasin.\nLe PC principal se relie maintenant tout seul, et un téléphone ou un autre PC affiche un bouton « Relier à nouveau »."
+    "ar": "جديد: «استعادة من ملف» على الهاتف وعلى الحاسوب، خلال الفترة التجريبية وبعد التفعيل. يحتفظ الجهاز بترخيصه: الاستعادة لا تغيّر التفعيل ولا أيام التجربة.\nإصلاح: عندما يعيد الحاسوب الرئيسي الربط، تُحذف روابطه القديمة من قائمة الأجهزة.",
+    "en": "New: \"Restore from file\" on phones and computers, in the trial and once activated. The device keeps its own licence: a restore never changes the activation or the trial days.\nFix: when the main PC links again, its old links are removed from the devices list.",
+    "fr": "Nouveau : « Restaurer depuis un fichier » sur téléphone et sur PC, pendant l'essai et après l'activation. L'appareil garde sa propre licence : une restauration ne change ni l'activation ni les jours d'essai.\nCorrection : quand le PC principal se relie à nouveau, ses anciens liens sont retirés de la liste des appareils."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.12.2-18/Doukkany-1.12.2-18.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.12.2-18",
-  "sha256": "87b5b813755f370a3b3fdcc0a825c0cf5f8a8599d13ce7c8261cd6f7a8d0e994",
-  "size": 32349523,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.14.0-20/Doukkany-1.14.0-20.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.14.0-20",
+  "sha256": "6c42ac28f356c21b9f27d547518b4d348aad21894b06203d769a1f814b255aa9",
+  "size": 32362824,
   "signed": false
 }
