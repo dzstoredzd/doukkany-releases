@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.14.0-20",
-  "version": "1.14.0",
-  "build": 20,
-  "commitSha": "958b1d95b92f79210f7c9a84196614967d8b92b4",
+  "releaseId": "1.15.0-21",
+  "version": "1.15.0",
+  "build": 21,
+  "commitSha": "c602b3ba5cb1bb3edc1a9dd397b20e4f2b6239a2",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: «استعادة من ملف» على الهاتف وعلى الحاسوب، خلال الفترة التجريبية وبعد التفعيل. يحتفظ الجهاز بترخيصه: الاستعادة لا تغيّر التفعيل ولا أيام التجربة.\nإصلاح: عندما يعيد الحاسوب الرئيسي الربط، تُحذف روابطه القديمة من قائمة الأجهزة.",
-    "en": "New: \"Restore from file\" on phones and computers, in the trial and once activated. The device keeps its own licence: a restore never changes the activation or the trial days.\nFix: when the main PC links again, its old links are removed from the devices list.",
-    "fr": "Nouveau : « Restaurer depuis un fichier » sur téléphone et sur PC, pendant l'essai et après l'activation. L'appareil garde sa propre licence : une restauration ne change ni l'activation ni les jours d'essai.\nCorrection : quand le PC principal se relie à nouveau, ses anciens liens sont retirés de la liste des appareils."
+    "ar": "جديد: «وصول بضاعة جديد» أسهل وأسرع: 3 خطوات على الهاتف مع قراءة الباركود دون توقف، وشاشة أوضح على الحاسوب.\nجديد: دروس الفيديو في قائمة داخل التطبيق، مع علامة على ما شاهدته.\nجديد: اختر نوع محلك عند البداية، فتظهر الصفحات المناسبة أسفل شاشة الهاتف.\nتحسين: إعدادات الهاتف مرتبة في مجموعات، و«الفئات» و«طباعة الملصقات» في «المزيد».",
+    "en": "New: \"New delivery\" is easier and faster: 3 steps on phones with non-stop barcode scanning, and a clearer screen on computers.\nNew: video lessons in a list inside the app, with a mark on the ones you watched.\nNew: choose your kind of shop at the start and the right pages show at the bottom of the phone.\nBetter: phone settings are grouped, and \"Categories\" and \"Print labels\" are in \"More\".",
+    "fr": "Nouveau : « Nouvel arrivage » plus simple et plus rapide : 3 étapes sur téléphone avec scan sans arrêt, écran plus clair sur PC.\nNouveau : les leçons vidéo dans une liste dans l'application, avec une marque sur celles déjà vues.\nNouveau : choisissez votre type de commerce au début, les bonnes pages s'affichent en bas du téléphone.\nMieux : réglages du téléphone par groupes ; « Catégories » et « Imprimer des étiquettes » dans « Plus »."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.14.0-20/Doukkany-1.14.0-20.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.14.0-20",
-  "sha256": "6c42ac28f356c21b9f27d547518b4d348aad21894b06203d769a1f814b255aa9",
-  "size": 32362824,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.15.0-21/Doukkany-1.15.0-21.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.15.0-21",
+  "sha256": "af632aee633d6caf4515f2118c36503ce7d2ae7d22e9374007877b7a4dbad3b9",
+  "size": 32422992,
   "signed": false
 }
