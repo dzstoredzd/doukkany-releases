@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.17.0-23",
-  "version": "1.17.0",
-  "build": 23,
-  "commitSha": "ca72460860dbc2284035d6c9990069d65c81eac8",
+  "releaseId": "1.18.0-24",
+  "version": "1.18.0",
+  "build": 24,
+  "commitSha": "c9a2bb8ad0f21a73e3a63ccdcc64be374ee20ee7",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: صفحة السلعة أوضح: الأزرار المهمة تحت الاسم، وكل خانة (السعر، الكمية) فيها الزر الذي يغيّرها.\nإصلاح: في التطبيق بالإنجليزية، تُطبع الأسماء العربية صحيحة على الملصقات والوصولات وأوراق التصليح.",
-    "en": "New: a clearer product page: the main buttons are under the name, and each box (price, stock) has the button that changes it.\nFix: in the English app, Arabic names now print correctly on labels, receipts and repair papers.",
-    "fr": "Nouveau : une page produit plus claire : les boutons principaux sont sous le nom, et chaque case (prix, stock) a le bouton qui la change.\nCorrection : dans l'application en anglais, les noms arabes s'impriment correctement sur les étiquettes, tickets et fiches de réparation."
+    "ar": "جديد: شريط التجربة يعرض الأيام المتبقية بلون واضح.\nجديد: صفحة واضحة لتفعيل التطبيق: الأسعار، وواتساب، والاتصال، وإدخال رمز التفعيل في مكان واحد.",
+    "en": "New: the trial banner shows the days left in a clear color.\nNew: a clear page to activate the app: prices, WhatsApp, call and the activation code in one place.",
+    "fr": "Nouveau : la bannière d'essai montre les jours restants avec une couleur claire.\nNouveau : une page claire pour activer l'application : prix, WhatsApp, appel et code d'activation au même endroit."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.17.0-23/Doukkany-1.17.0-23.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.17.0-23",
-  "sha256": "483a699587ea1dbe50e05fe4408bb579057a33f85ef572e85f8779d758a8293e",
-  "size": 32479452,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.18.0-24/Doukkany-1.18.0-24.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.18.0-24",
+  "sha256": "14bf43600b839b75f62e7a8583a72e73db077df71865d8ba698ac5b366e65ed9",
+  "size": 32496365,
   "signed": false
 }
