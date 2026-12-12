@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.18.0-24",
-  "version": "1.18.0",
-  "build": 24,
-  "commitSha": "c9a2bb8ad0f21a73e3a63ccdcc64be374ee20ee7",
+  "releaseId": "1.19.0-25",
+  "version": "1.19.0",
+  "build": 25,
+  "commitSha": "9cfe9ba00ed153588af0831815e5d523fe76b334",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: شريط التجربة يعرض الأيام المتبقية بلون واضح.\nجديد: صفحة واضحة لتفعيل التطبيق: الأسعار، وواتساب، والاتصال، وإدخال رمز التفعيل في مكان واحد.",
-    "en": "New: the trial banner shows the days left in a clear color.\nNew: a clear page to activate the app: prices, WhatsApp, call and the activation code in one place.",
-    "fr": "Nouveau : la bannière d'essai montre les jours restants avec une couleur claire.\nNouveau : une page claire pour activer l'application : prix, WhatsApp, appel et code d'activation au même endroit."
+    "ar": "جديد: الدفع مباشرة من شريط السلة على الهاتف.\nجديد: زر «شراء التطبيق» ظاهر دائمًا في القائمة.\nتحسين: كلمات أبسط وأوضح في كل الشاشات.\nتحسين: عند دفع زبون أو مورد ترى الدين قبل الدفع وبعده.\nتحسين: شريط التجربة أصغر ويبقى ظاهرًا حتى نهاية التجربة.\nإصلاح: أرقام الهاتف تظهر بالترتيب الصحيح.",
+    "en": "New: pay straight from the cart bar on phones.\nNew: a \"Buy the app\" button always in the menu.\nBetter: simpler, clearer words on every screen.\nBetter: customer and supplier payments show the debt before and after.\nBetter: a smaller trial banner that stays visible until the trial ends.\nFix: phone numbers show in the right order.",
+    "fr": "Nouveau : payer directement depuis la barre du panier sur téléphone.\nNouveau : un bouton « Acheter l'application » toujours dans le menu.\nMieux : des mots plus simples et plus clairs sur tous les écrans.\nMieux : les paiements des clients et fournisseurs montrent la dette avant et après.\nMieux : une bannière d'essai plus petite, visible jusqu'à la fin de l'essai.\nCorrection : les numéros de téléphone s'affichent dans le bon ordre."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.18.0-24/Doukkany-1.18.0-24.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.18.0-24",
-  "sha256": "14bf43600b839b75f62e7a8583a72e73db077df71865d8ba698ac5b366e65ed9",
-  "size": 32496365,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.19.0-25/Doukkany-1.19.0-25.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.19.0-25",
+  "sha256": "037a67b643b0c0e9dafec3227e151f70f26bbcefb42c031f3e2f96bd2223bf91",
+  "size": 32539708,
   "signed": false
 }
