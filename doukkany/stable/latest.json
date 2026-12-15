@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.19.0-25",
-  "version": "1.19.0",
-  "build": 25,
-  "commitSha": "9cfe9ba00ed153588af0831815e5d523fe76b334",
+  "releaseId": "1.20.0-26",
+  "version": "1.20.0",
+  "build": 26,
+  "commitSha": "d28fecb7a15bab789596af9d647c9d69b3678b9e",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: الدفع مباشرة من شريط السلة على الهاتف.\nجديد: زر «شراء التطبيق» ظاهر دائمًا في القائمة.\nتحسين: كلمات أبسط وأوضح في كل الشاشات.\nتحسين: عند دفع زبون أو مورد ترى الدين قبل الدفع وبعده.\nتحسين: شريط التجربة أصغر ويبقى ظاهرًا حتى نهاية التجربة.\nإصلاح: أرقام الهاتف تظهر بالترتيب الصحيح.",
-    "en": "New: pay straight from the cart bar on phones.\nNew: a \"Buy the app\" button always in the menu.\nBetter: simpler, clearer words on every screen.\nBetter: customer and supplier payments show the debt before and after.\nBetter: a smaller trial banner that stays visible until the trial ends.\nFix: phone numbers show in the right order.",
-    "fr": "Nouveau : payer directement depuis la barre du panier sur téléphone.\nNouveau : un bouton « Acheter l'application » toujours dans le menu.\nMieux : des mots plus simples et plus clairs sur tous les écrans.\nMieux : les paiements des clients et fournisseurs montrent la dette avant et après.\nMieux : une bannière d'essai plus petite, visible jusqu'à la fin de l'essai.\nCorrection : les numéros de téléphone s'affichent dans le bon ordre."
+    "ar": "جديد: أضف صورة لكل منتج أو خدمة من المعرض أو الكاميرا.\nجديد: اختر في الإعدادات حجم الصور في شاشة البيع: بدون، صغيرة أو كبيرة.\nجديد: الصور تظهر في القوائم وفي صفحة المنتج.\nجديد: النسخة الاحتياطية تحفظ الصور مع بيانات المحل.\nجديد: الهاتف المربوط بالحاسوب الرئيسي يرى الصور أيضًا.",
+    "en": "New: add a picture to each product or service, from the gallery or the camera.\nNew: choose the picture size on the Sell screen in Settings: none, small or big.\nNew: pictures show in the lists and on the product page.\nNew: backups keep the pictures with the shop data.\nNew: a phone linked to the main PC sees the pictures too.",
+    "fr": "Nouveau : ajoutez une photo à chaque produit ou service, depuis la galerie ou l'appareil photo.\nNouveau : choisissez la taille des photos à la vente dans les Paramètres : aucune, petite ou grande.\nNouveau : les photos s'affichent dans les listes et sur la page du produit.\nNouveau : les sauvegardes gardent les photos avec les données du magasin.\nNouveau : un téléphone relié au PC principal voit aussi les photos."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.19.0-25/Doukkany-1.19.0-25.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.19.0-25",
-  "sha256": "037a67b643b0c0e9dafec3227e151f70f26bbcefb42c031f3e2f96bd2223bf91",
-  "size": 32539708,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.20.0-26/Doukkany-1.20.0-26.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.20.0-26",
+  "sha256": "e18ccb94d846be9f3b7103a8e2021d42e4fefdfa0817720138c78f08fc392efb",
+  "size": 32662378,
   "signed": false
 }
