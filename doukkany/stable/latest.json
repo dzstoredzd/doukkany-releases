@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.20.0-26",
-  "version": "1.20.0",
-  "build": 26,
-  "commitSha": "d28fecb7a15bab789596af9d647c9d69b3678b9e",
+  "releaseId": "1.21.0-27",
+  "version": "1.21.0",
+  "build": 27,
+  "commitSha": "17983cb8edcdd5aa1e7e0313bbb16e719e614c77",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: أضف صورة لكل منتج أو خدمة من المعرض أو الكاميرا.\nجديد: اختر في الإعدادات حجم الصور في شاشة البيع: بدون، صغيرة أو كبيرة.\nجديد: الصور تظهر في القوائم وفي صفحة المنتج.\nجديد: النسخة الاحتياطية تحفظ الصور مع بيانات المحل.\nجديد: الهاتف المربوط بالحاسوب الرئيسي يرى الصور أيضًا.",
-    "en": "New: add a picture to each product or service, from the gallery or the camera.\nNew: choose the picture size on the Sell screen in Settings: none, small or big.\nNew: pictures show in the lists and on the product page.\nNew: backups keep the pictures with the shop data.\nNew: a phone linked to the main PC sees the pictures too.",
-    "fr": "Nouveau : ajoutez une photo à chaque produit ou service, depuis la galerie ou l'appareil photo.\nNouveau : choisissez la taille des photos à la vente dans les Paramètres : aucune, petite ou grande.\nNouveau : les photos s'affichent dans les listes et sur la page du produit.\nNouveau : les sauvegardes gardent les photos avec les données du magasin.\nNouveau : un téléphone relié au PC principal voit aussi les photos."
+    "ar": "جديد: اشترِ رخصتك من التطبيق عبر BaridiMob أو CCP أو الدفع عند الاستلام (في الجزائر).\nجديد: أرسل وصل الدفع من التطبيق وتابع طلبك، ويتفعّل التطبيق بعد تأكيد الدفع.\nجديد: شاشة ترحيب أوضح عند أول تشغيل على الهاتف.\nتحسين: صفحة الشراء أبسط وأسهل للقراءة.\nتحسين: شعار واتساب على أزرار التواصل.",
+    "en": "New: buy your licence in the app with BaridiMob, CCP or cash on delivery (Algeria).\nNew: send your payment receipt from the app and follow your order. The app activates once the payment is confirmed.\nNew: a clearer welcome screen the first time you open the app on a phone.\nBetter: a simpler buy page that is easier to read.\nBetter: the WhatsApp logo on the contact buttons.",
+    "fr": "Nouveau : achetez votre licence dans l'application par BaridiMob, CCP ou à la livraison (en Algérie).\nNouveau : envoyez le reçu depuis l'application et suivez votre commande. L'application s'active après confirmation du paiement.\nNouveau : un écran d'accueil plus clair au premier démarrage sur téléphone.\nMieux : une page d'achat plus simple et plus facile à lire.\nMieux : le logo WhatsApp sur les boutons de contact."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.20.0-26/Doukkany-1.20.0-26.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.20.0-26",
-  "sha256": "e18ccb94d846be9f3b7103a8e2021d42e4fefdfa0817720138c78f08fc392efb",
-  "size": 32662378,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.21.0-27/Doukkany-1.21.0-27.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.21.0-27",
+  "sha256": "07b2e927817780e3d562a29ae14c54904fc5116a1dfd9116cffa716d10478d48",
+  "size": 32793455,
   "signed": false
 }
