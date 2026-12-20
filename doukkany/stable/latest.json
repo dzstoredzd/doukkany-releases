@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.22.0-28",
-  "version": "1.22.0",
-  "build": 28,
-  "commitSha": "f443cb34573544fa21013ae9a45586a03bbd78cd",
+  "releaseId": "1.24.0-30",
+  "version": "1.24.0",
+  "build": 30,
+  "commitSha": "c3f7fe962d958b7c2a8d89a20823226cee342cf4",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: صور المنتجات والخدمات تعمل الآن على الكمبيوتر الرئيسي للمحل وعلى الهواتف المرتبطة به.\nجديد: النسخ الاحتياطية على الكمبيوتر الرئيسي تحفظ الصور أيضًا وتعيدها عند الاسترجاع.",
-    "en": "New: product and service pictures now work on the shop's main PC and on the phones linked to it.\nNew: backups on the main PC keep the pictures too, and put them back when you restore.",
-    "fr": "Nouveau : les photos des produits et services fonctionnent maintenant sur le PC principal du magasin et sur les téléphones reliés.\nNouveau : les sauvegardes sur le PC principal gardent aussi les photos et les remettent à la restauration."
+    "ar": "إشعارات أوضح: إشعار واحد لكل مجموعة من المنتجات (نفد، قليل، انتهت صلاحيته، تنتهي قريبًا)، وعند الضغط عليه تفتح المنتجات المعنية.\nصفحة جديدة «منتجات تحتاج انتباهك».\nعلى الحاسوب: تظهر الإشعارات تحت الجرس، وتعمل أيضًا على حاسوب المتجر الرئيسي.\nملخص المبيعات على الهاتف لا يُظهر المبالغ إلا إذا فعّلت «إظهار المبالغ في إشعار الهاتف».\nحفظ أكثر أمانًا للمبيعات والبيانات.",
+    "en": "Clearer notifications: one notification for each group of products (out of stock, low, expired, expiring soon), and a tap opens those products.\nNew page \"Products that need attention\".\nOn the PC: notifications open under the bell, and they also work on the shop's main PC.\nThe phone sales summary shows amounts only if you turn on \"Show amounts in the phone notification\".\nSafer saving of sales and data.",
+    "fr": "Notifications plus claires : une seule notification par groupe de produits (rupture, stock bas, périmés, bientôt périmés), et un appui ouvre ces produits.\nNouvelle page « Produits à vérifier ».\nSur le PC : les notifications s'ouvrent sous la cloche, et marchent aussi sur le PC principal du magasin.\nLe résumé des ventes sur le téléphone n'affiche les montants que si vous activez « Afficher les montants dans la notification ».\nEnregistrement plus sûr des ventes et des données."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.22.0-28/Doukkany-1.22.0-28.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.22.0-28",
-  "sha256": "3069365becbee1b069f7a11090bc6fe2d34635b794361f663f994c2ed0339442",
-  "size": 32828242,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.24.0-30/Doukkany-1.24.0-30.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.24.0-30",
+  "sha256": "73a888699a757d31a2f903df557e8b30b2ebe606494f967884377ce08347cf8c",
+  "size": 32954646,
   "signed": false
 }
