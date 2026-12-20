@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.21.0-27",
-  "version": "1.21.0",
-  "build": 27,
-  "commitSha": "17983cb8edcdd5aa1e7e0313bbb16e719e614c77",
+  "releaseId": "1.22.0-28",
+  "version": "1.22.0",
+  "build": 28,
+  "commitSha": "f443cb34573544fa21013ae9a45586a03bbd78cd",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: اشترِ رخصتك من التطبيق عبر BaridiMob أو CCP أو الدفع عند الاستلام (في الجزائر).\nجديد: أرسل وصل الدفع من التطبيق وتابع طلبك، ويتفعّل التطبيق بعد تأكيد الدفع.\nجديد: شاشة ترحيب أوضح عند أول تشغيل على الهاتف.\nتحسين: صفحة الشراء أبسط وأسهل للقراءة.\nتحسين: شعار واتساب على أزرار التواصل.",
-    "en": "New: buy your licence in the app with BaridiMob, CCP or cash on delivery (Algeria).\nNew: send your payment receipt from the app and follow your order. The app activates once the payment is confirmed.\nNew: a clearer welcome screen the first time you open the app on a phone.\nBetter: a simpler buy page that is easier to read.\nBetter: the WhatsApp logo on the contact buttons.",
-    "fr": "Nouveau : achetez votre licence dans l'application par BaridiMob, CCP ou à la livraison (en Algérie).\nNouveau : envoyez le reçu depuis l'application et suivez votre commande. L'application s'active après confirmation du paiement.\nNouveau : un écran d'accueil plus clair au premier démarrage sur téléphone.\nMieux : une page d'achat plus simple et plus facile à lire.\nMieux : le logo WhatsApp sur les boutons de contact."
+    "ar": "جديد: صور المنتجات والخدمات تعمل الآن على الكمبيوتر الرئيسي للمحل وعلى الهواتف المرتبطة به.\nجديد: النسخ الاحتياطية على الكمبيوتر الرئيسي تحفظ الصور أيضًا وتعيدها عند الاسترجاع.",
+    "en": "New: product and service pictures now work on the shop's main PC and on the phones linked to it.\nNew: backups on the main PC keep the pictures too, and put them back when you restore.",
+    "fr": "Nouveau : les photos des produits et services fonctionnent maintenant sur le PC principal du magasin et sur les téléphones reliés.\nNouveau : les sauvegardes sur le PC principal gardent aussi les photos et les remettent à la restauration."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.21.0-27/Doukkany-1.21.0-27.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.21.0-27",
-  "sha256": "07b2e927817780e3d562a29ae14c54904fc5116a1dfd9116cffa716d10478d48",
-  "size": 32793455,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.22.0-28/Doukkany-1.22.0-28.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.22.0-28",
+  "sha256": "3069365becbee1b069f7a11090bc6fe2d34635b794361f663f994c2ed0339442",
+  "size": 32828242,
   "signed": false
 }
