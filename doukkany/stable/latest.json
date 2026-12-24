@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.24.0-30",
-  "version": "1.24.0",
-  "build": 30,
-  "commitSha": "c3f7fe962d958b7c2a8d89a20823226cee342cf4",
+  "releaseId": "1.27.1-35",
+  "version": "1.27.1",
+  "build": 35,
+  "commitSha": "9000069e62493d7afafe88d52c14452fccd5e30a",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "إشعارات أوضح: إشعار واحد لكل مجموعة من المنتجات (نفد، قليل، انتهت صلاحيته، تنتهي قريبًا)، وعند الضغط عليه تفتح المنتجات المعنية.\nصفحة جديدة «منتجات تحتاج انتباهك».\nعلى الحاسوب: تظهر الإشعارات تحت الجرس، وتعمل أيضًا على حاسوب المتجر الرئيسي.\nملخص المبيعات على الهاتف لا يُظهر المبالغ إلا إذا فعّلت «إظهار المبالغ في إشعار الهاتف».\nحفظ أكثر أمانًا للمبيعات والبيانات.",
-    "en": "Clearer notifications: one notification for each group of products (out of stock, low, expired, expiring soon), and a tap opens those products.\nNew page \"Products that need attention\".\nOn the PC: notifications open under the bell, and they also work on the shop's main PC.\nThe phone sales summary shows amounts only if you turn on \"Show amounts in the phone notification\".\nSafer saving of sales and data.",
-    "fr": "Notifications plus claires : une seule notification par groupe de produits (rupture, stock bas, périmés, bientôt périmés), et un appui ouvre ces produits.\nNouvelle page « Produits à vérifier ».\nSur le PC : les notifications s'ouvrent sous la cloche, et marchent aussi sur le PC principal du magasin.\nLe résumé des ventes sur le téléphone n'affiche les montants que si vous activez « Afficher les montants dans la notification ».\nEnregistrement plus sûr des ventes et des données."
+    "ar": "تقارير أوضح: مقارنة عادلة بين الفترات، وسبب الخسارة، ورسوم تظهر كاملة.\nإضافة سريعة أسهل: الاسم والسعر أولًا، والباركود في الأخير.\nفي الهاتف: الإيرادات والديون والزكاة وملخص اليوم مباشرة من «المزيد».\nدروس الفيديو أبسط في الهاتف.\nالصفحات الفارغة تشرح لك الخطوة التالية.\nعمل أخف على حاسوب المحل عند ربط الهاتف به.",
+    "en": "Clearer reports: fair comparison between periods, the reason for a loss, and charts that are never cut.\nEasier quick add: name and price first, barcode last.\nOn phones: revenue, debts, zakat and today's summary straight from More.\nSimpler video lessons on phones.\nEmpty pages now tell you what to do next.\nLighter work when a phone is linked to the shop PC.",
+    "fr": "Rapports plus clairs : comparaison juste entre périodes, raison d'une perte, graphiques jamais coupés.\nAjout rapide plus simple : nom et prix d'abord, code-barres en dernier.\nSur téléphone : ventes, dettes, zakat et résumé du jour directement dans Plus.\nLeçons vidéo plus simples sur téléphone.\nLes pages vides indiquent quoi faire ensuite.\nPlus léger quand le téléphone est lié au PC du magasin."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.24.0-30/Doukkany-1.24.0-30.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.24.0-30",
-  "sha256": "73a888699a757d31a2f903df557e8b30b2ebe606494f967884377ce08347cf8c",
-  "size": 32954646,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.27.1-35/Doukkany-1.27.1-35.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.27.1-35",
+  "sha256": "a45b42f9b23bdd21da07f5cac622e84589e945b5ceafbf2fe859d3879c8a7584",
+  "size": 33366539,
   "signed": false
 }
