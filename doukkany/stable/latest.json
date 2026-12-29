@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "channel": "stable",
   "environment": "production",
-  "releaseId": "1.28.0-36",
-  "version": "1.28.0",
-  "build": 36,
-  "commitSha": "4b8f3e1091b8a1c7c33c16930bdcbc1be8c72187",
+  "releaseId": "1.29.0-37",
+  "version": "1.29.0",
+  "build": 37,
+  "commitSha": "cf8a6b300b4bf8ebc05598b1bf2a6f496436bb5c",
   "productionEligible": true,
   "releaseNotes": {
-    "ar": "جديد: إصدار فاتورة من أي بيع، طباعة A4 أو ملف PDF (لمحلات الجزائر). يمكن إيقافها من الإعدادات.\nفي الهاتف: أضف الزبائن والموردين من جهات الاتصال، واتصل بهم أو راسلهم من صفحتهم.\nزر الرجوع يعيدك إلى «المزيد».\nعربون التصليح يدخل الصندوق المفتوح دائمًا.\nرقم هاتف المحل يُطلب عند إنشاء محل جديد.\nدروس فيديو جديدة للهاتف.",
-    "en": "New: make an invoice from any sale, print it on A4 or share a PDF (shops in Algeria). You can turn it off in Settings.\nOn phones: add customers and suppliers from your contacts, then call or message them from their page.\nBack now returns to More.\nA repair deposit always goes into the open cash drawer.\nA new shop asks for its phone number.\nNew video lessons for phones.",
-    "fr": "Nouveau : faites une facture depuis une vente, en A4 ou PDF (magasins en Algérie). Désactivable dans les réglages.\nSur téléphone : ajoutez clients et fournisseurs depuis vos contacts, puis appelez-les ou écrivez-leur.\nRetour revient à Plus.\nL'acompte d'une réparation entre toujours dans la caisse ouverte.\nUn nouveau magasin demande son numéro de téléphone.\nNouvelles leçons vidéo sur téléphone."
+    "ar": "جديد: اشترِ التطبيق بالبطاقة الذهبية من صفحة دفع آمنة، فيتفعّل وحده بعد الدفع.\nالدفع عند الاستلام: التوصيل إلى المنزل أو إلى مكتب ZR Express قريب منك، والسعر حسب الولاية.\nتتبّع طلبك من التطبيق: رقم التتبّع، وهل وصل إلى المكتب.\nالدفع عبر BaridiMob أو CCP: يتفعّل التطبيق خلال 24 ساعة عادة.",
+    "en": "New: buy the app with an EDAHABIA card on a secure payment page. It activates by itself after the payment.\nCash on delivery: to your home or to a ZR Express desk near you. The price depends on the wilaya.\nFollow your order in the app: the tracking number, and when it reaches the desk.\nBaridiMob or CCP: the app is usually active within 24 hours.",
+    "fr": "Nouveau : achetez l'application avec la carte EDAHABIA sur une page de paiement sécurisée. Elle s'active seule après le paiement.\nPaiement à la livraison : à domicile ou dans un bureau ZR Express près de vous. Le prix dépend de la wilaya.\nSuivez votre commande dans l'application : numéro de suivi et arrivée au bureau.\nBaridiMob ou CCP : l'application est en général active sous 24 heures."
   },
-  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.28.0-36/Doukkany-1.28.0-36.exe",
-  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.28.0-36",
-  "sha256": "e74aac9264265a98d9cdfdf325db9a028dfebe8d0f1611ffc55b5054811beea6",
-  "size": 33616980,
+  "downloadUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/download/v1.29.0-37/Doukkany-1.29.0-37.exe",
+  "releasePageUrl": "https://github.com/dzstoredzd/doukkany-releases/releases/tag/v1.29.0-37",
+  "sha256": "db0a023f4d253fb411f9046552a1f8718105ca35613bdf577c223299993b0340",
+  "size": 33641721,
   "signed": false
 }
